@@ -52,7 +52,7 @@ task-management-api/
 │   ├── authRoutes.js
 │   └── taskRoutes.js
 │
-├── .env
+├── .env.example
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
@@ -65,7 +65,7 @@ task-management-api/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nandniyadavv/task-management-api.git
 cd task-management-api
 ```
 
