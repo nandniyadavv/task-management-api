@@ -153,6 +153,7 @@ const getTaskById = async (req, res) => {
 };
 
 
+
 // UPDATE TASK
 const updateTask = async (req, res) => {
     try {
@@ -163,12 +164,36 @@ const updateTask = async (req, res) => {
             });
         }
 
+        // Allow only task fields to be updated
+        const allowedFields = [
+            "title",
+            "description",
+            "status",
+            "priority",
+            "dueDate"
+        ];
+
+        const updates = {};
+
+        allowedFields.forEach((field) => {
+            if (Object.prototype.hasOwnProperty.call(req.body, field)) {
+                updates[field] = req.body[field];
+            }
+        });
+
+        if (Object.keys(updates).length === 0) {
+            return res.status(400).json({
+                success: false,
+                message: "No valid task fields provided for update"
+            });
+        }
+
         const task = await Task.findOneAndUpdate(
             {
                 _id: req.params.id,
                 user: getUserId(req)
             },
-            req.body,
+            updates,
             {
                 new: true,
                 runValidators: true
@@ -189,7 +214,10 @@ const updateTask = async (req, res) => {
         });
 
     } catch (error) {
-        if (error.name === "ValidationError" || error.name === "CastError") {
+        if (
+            error.name === "ValidationError" ||
+            error.name === "CastError"
+        ) {
             return res.status(400).json({
                 success: false,
                 message: error.message
@@ -202,6 +230,7 @@ const updateTask = async (req, res) => {
         });
     }
 };
+
 
 
 // DELETE TASK
