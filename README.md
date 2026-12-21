@@ -1,4 +1,3 @@
-
 # Task Management API
 
 A RESTful Task Management API built using Node.js, Express.js, and MongoDB. It allows users to register, log in, and securely manage their personal tasks with JWT authentication.
@@ -9,6 +8,7 @@ A RESTful Task Management API built using Node.js, Express.js, and MongoDB. It a
 - Password hashing using bcrypt
 - JWT-based authentication
 - Protected API routes
+- Logged-in user profile retrieval
 - Create, read, update, and delete tasks (CRUD)
 - User-specific task management
 - Task pagination
@@ -50,6 +50,7 @@ task-management-api/
 │
 ├── routes/
 │   ├── authRoutes.js
+│   ├── userRoutes.js
 │   └── taskRoutes.js
 │
 ├── .env.example
@@ -113,7 +114,12 @@ http://localhost:5001
 |---|---|---|---|
 | POST | `/api/auth/register` | Register a user | Public |
 | POST | `/api/auth/login` | Log in a user | Public |
-| GET | `/api/auth/me` | Get logged-in user profile | Protected |
+
+### User
+
+| Method | Endpoint | Description | Access |
+|---|---|---|---|
+| GET | `/api/users/me` | Get logged-in user profile | Protected |
 
 ### Tasks
 
@@ -201,7 +207,7 @@ Example unauthorized response:
 
 ## Testing
 
-API endpoints were tested using Postman, including:
+API endpoints are tested using Postman, including:
 
 - User registration and login
 - JWT authentication and authorization
