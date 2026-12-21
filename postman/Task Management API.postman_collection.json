@@ -1,3 +1,4 @@
+
 {
   "info": {
     "_postman_id": "791603c6-c71a-4b9b-9002-759ae50ded43",
@@ -23,14 +24,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/auth/register",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "auth",
-            "register"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "register"]
         }
       },
       "response": []
@@ -43,14 +38,12 @@
           "script": {
             "type": "text/javascript",
             "exec": [
-              "",
               "const response = pm.response.json();",
               "",
               "if (response.success && response.token) {",
               "    pm.environment.set(\"token\", response.token);",
               "    console.log(\"JWT token saved successfully!\");",
-              "}",
-              ""
+              "}"
             ]
           }
         }
@@ -60,7 +53,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"email\": \"nandni.test@example.com\",\n  \"password\": \"Nandni123456\"\n}",
+          "raw": "{\n  \"email\": \"your_email@example.com\",\n  \"password\": \"your_password\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -69,14 +62,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/auth/login",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "auth",
-            "login"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "login"]
         }
       },
       "response": []
@@ -97,13 +84,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/tasks",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
         }
       },
       "response": []
@@ -115,13 +97,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
         }
       },
       "response": []
@@ -133,14 +110,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks/6b2980d6d69be2c002239e27",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks",
-            "6b2980d6d69be2c002239e27"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "6b2980d6d69be2c002239e27"]
         }
       },
       "response": []
@@ -152,7 +123,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"title\": \"Updated Postman API Testing\",\n    \"description\": \"Testing UPDATE task endpoint\",\n    \"status\": \"In Progress\",\n    \"priority\": \"Medium\"\n}",
+          "raw": "{\n  \"title\": \"Updated Postman API Testing\",\n  \"description\": \"Testing UPDATE task endpoint\",\n  \"status\": \"In Progress\",\n  \"priority\": \"Medium\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -161,14 +132,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/tasks/6b2980d6d69be2c002239e27",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks",
-            "6b2980d6d69be2c002239e27"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "6b2980d6d69be2c002239e27"]
         }
       },
       "response": []
@@ -180,14 +145,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks/6b2980d6d69be2c002239e27",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks",
-            "6b2980d6d69be2c002239e27"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "6b2980d6d69be2c002239e27"]
         }
       },
       "response": []
@@ -199,7 +158,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"title\": \"DSA Preparation\",\n    \"description\": \"Practice data structures and algorithms\",\n    \"status\": \"Pending\",\n    \"priority\": \"High\"\n}",
+          "raw": "{\n  \"title\": \"DSA Preparation\",\n  \"description\": \"Practice data structures and algorithms\",\n  \"status\": \"Pending\",\n  \"priority\": \"High\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -208,13 +167,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/tasks",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
         }
       },
       "response": []
@@ -226,7 +180,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"title\": \"OS Revision\",\n    \"description\": \"Prepare operating systems concepts\",\n    \"status\": \"In Progress\",\n    \"priority\": \"Medium\"\n}",
+          "raw": "{\n  \"title\": \"OS Revision\",\n  \"description\": \"Prepare operating systems concepts\",\n  \"status\": \"In Progress\",\n  \"priority\": \"Medium\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -235,13 +189,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/tasks",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
         }
       },
       "response": []
@@ -253,7 +202,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"title\": \"Java Practice\",\n    \"description\": \"Practice Java programming\",\n    \"status\": \"Completed\",\n    \"priority\": \"Low\"\n}",
+          "raw": "{\n  \"title\": \"Java Practice\",\n  \"description\": \"Practice Java programming\",\n  \"status\": \"Completed\",\n  \"priority\": \"Low\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -262,13 +211,8 @@
         },
         "url": {
           "raw": "{{baseUrl}}/api/tasks",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
         }
       },
       "response": []
@@ -280,22 +224,11 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks?page=2&limit=2",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ],
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"],
           "query": [
-            {
-              "key": "page",
-              "value": "2"
-            },
-            {
-              "key": "limit",
-              "value": "2"
-            }
+            {"key": "page", "value": "2"},
+            {"key": "limit", "value": "2"}
           ]
         }
       },
@@ -308,18 +241,10 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks?search=DSA",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ],
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"],
           "query": [
-            {
-              "key": "search",
-              "value": "DSA"
-            }
+            {"key": "search", "value": "DSA"}
           ]
         }
       },
@@ -332,18 +257,10 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks?status=Pending",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ],
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"],
           "query": [
-            {
-              "key": "status",
-              "value": "Pending"
-            }
+            {"key": "status", "value": "Pending"}
           ]
         }
       },
@@ -356,18 +273,10 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks?priority=High",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks"
-          ],
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"],
           "query": [
-            {
-              "key": "priority",
-              "value": "High"
-            }
+            {"key": "priority", "value": "High"}
           ]
         }
       },
@@ -380,33 +289,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/api/tasks/summary",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "tasks",
-            "summary"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "New Request",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "{{baseUrl}}/api/auth/me",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "api",
-            "auth",
-            "me"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "summary"]
         }
       },
       "response": []
@@ -418,12 +302,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/this-route-does-not-exist",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "this-route-does-not-exist"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["this-route-does-not-exist"]
         }
       },
       "response": []
@@ -435,33 +315,21 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/health",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "health"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
         }
       },
       "response": []
     },
     {
-      "name": "New Request",
+      "name": "Get User Profile",
       "request": {
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://localhost:5001/api/users/me",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "5001",
-          "path": [
-            "api",
-            "users",
-            "me"
-          ]
+          "raw": "{{baseUrl}}/api/users/me",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "users", "me"]
         }
       },
       "response": []
@@ -476,5 +344,12 @@
         "type": "string"
       }
     ]
-  }
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5001",
+      "type": "string"
+    }
+  ]
 }
