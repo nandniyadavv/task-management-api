@@ -53,6 +53,9 @@ task-management-api/
 │   ├── userRoutes.js
 │   └── taskRoutes.js
 │
+├── postman/
+│   └── Task Management API.postman_collection.json
+│
 ├── .env.example
 ├── .gitignore
 ├── package.json
@@ -207,7 +210,13 @@ Example unauthorized response:
 
 ## Testing
 
-API endpoints are tested using Postman, including:
+The API can be tested using Postman.
+
+The Postman collection is available at:
+
+`postman/Task Management API.postman_collection.json`
+
+Import this collection into Postman to test the API endpoints, including:
 
 - User registration and login
 - JWT authentication and authorization
